@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wandling: A Witch's Potion Adventure - Privacy Policy</title>
+<meta name="claude:search" content="Privacy policy page for Wandling: A Witch's Potion Adventure, a family-friendly puzzle and escape room adventure for Meta Quest by MAStudio. It explains that the game collects no personal information, uses no ads or analytics, and keeps chapter progress, stars, hidden gnomes and settings on the headset. Night-sky page with a gold title and a rainbow stripe of returning colors, in a cozy witch style.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { color-scheme:light dark; --bg:light-dark(#f4f1fb,#17142a); --card:light-dark(#ffffff,#221d3b); --text:light-dark(#2b2540,#ece8f7); --head:light-dark(#2a1f5c,#fff3c4); --muted:light-dark(#6a6385,#b6aed3); --accent:light-dark(#d9930d,#f5c242); --link:light-dark(#5a3fc0,#c9b8ff); --line:light-dark(#ddd6ef,#3a3360); }
+  :root[data-theme=light]{color-scheme:light} :root[data-theme=dark]{color-scheme:dark}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  * { box-sizing:border-box; min-width:0; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; overflow-x:clip; }
+  main { max-width:760px; margin:0 auto; padding:40px 16px 64px; }
+  h1 { font:700 clamp(1.7rem,5vw,2.4rem)/1.1 "Fredoka",system-ui,sans-serif; margin:0 0 6px; color:var(--head); }
+  h1 span { color:var(--accent); }
+  .colors { height:14px; margin:14px 0 18px; border-radius:999px; background:linear-gradient(90deg,#9aa0ad 0 22%,#e2504c 22% 37%,#f39a2e 37% 52%,#f5c242 52% 67%,#4fb36a 67% 82%,#3f8fe0 82% 100%); }
+  h2 { font:600 1.2rem/1.3 "Fredoka",system-ui,sans-serif; margin:32px 0 8px; color:var(--head); border-left:4px solid var(--accent); padding-left:10px; }
+  p, li { color:var(--text); }
+  .muted { color:var(--muted); font-size:.95rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 20px; margin:16px 0; }
+  a { color:var(--link); overflow-wrap:anywhere; }
+  ul { padding-left:22px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>WANDLING: <span>A Witch's Potion Adventure</span><br>Privacy Policy</h1>
+  <p class="muted">Developer: MAStudio &middot; Last updated: 19 December 2026</p>
+  <div class="colors" aria-hidden="true"></div>
+
+  <div class="card">
+    <strong>In short:</strong> Wandling: A Witch's Potion Adventure does not collect, sell or share your personal information. We do not use advertisements, analytics, tracking, player accounts, chat or our own online servers. Your chapters, stars, hidden gnomes and settings are stored locally on your device.
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>Wandling: A Witch's Potion Adventure ("Wandling") is a single-player, family-friendly virtual reality puzzle adventure for Meta Quest headsets, in which you brew potions, cast spells and solve escape room puzzles to bring the stolen colors back to a magic village. It is developed by MAStudio ("we", "us"). This Privacy Policy explains how information is handled when you use Wandling through the Meta Horizon Store.</p>
+
+  <h2>2. Information we collect</h2>
+  <p><strong>We do not collect personal information.</strong> Wandling does not require registration, player accounts, personal details or login information.</p>
+  <p>We do not use advertisements, analytics services, tracking technologies or third-party advertising SDKs. The game has no in-app purchases, no chat and no online multiplayer.</p>
+  <p>The following game information is stored locally on your device in the game's save files:</p>
+  <ul>
+    <li>Your story progress: solved puzzles, completed and unlocked chapters, and the magic ingredients you have collected.</li>
+    <li>Stars earned in each chapter, and the hidden gnomes you have found.</li>
+    <li>Journal information, such as which places you can return to.</li>
+    <li>Player preferences and game settings, such as walking or teleport movement, turn angle, walking speed, height adjustment, comfort edges, large text, message time, vibration, overall volume and music volume.</li>
+  </ul>
+  <p>This information is stored locally on your headset and is not transmitted to MAStudio.</p>
+
+  <h2>3. Information processed by Meta</h2>
+  <p>Wandling runs on the Meta Quest platform and may use Meta Platform SDK functionality to verify app ownership and access platform features.</p>
+  <p>Meta may process information associated with your Meta account and device when you use the app. MAStudio does not receive or independently store your Meta account credentials or personal account information through this process.</p>
+  <p>Head and controller tracking data may be processed in real time by the headset to provide the VR experience, such as grabbing, pouring, stirring, aiming your wand and ringing bells. We do not record or transmit this tracking data to our own servers.</p>
+  <p>For more information about how Meta handles information, please review the <a href="https://www.meta.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a> (https://www.meta.com/legal/privacy-policy/).</p>
+
+  <h2>4. How we use information</h2>
+  <p>Locally stored game data is used only to provide the gameplay experience, save your progress, remember your stars, gnomes and unlocked places, and maintain your preferences between sessions.</p>
+  <p>We do not use this information for advertising, profiling, marketing or tracking.</p>
+
+  <h2>5. Sharing of information</h2>
+  <p>We do not sell, rent or share personal information with third parties. Since we do not collect personal information or operate our own backend servers, we have no personal player database to share.</p>
+  <p>Meta processes platform-related information according to its own privacy policies and terms.</p>
+
+  <h2>6. Data retention and deletion</h2>
+  <p>Your progress and preferences remain stored locally on your headset. The game saves automatically after every solved puzzle, so you can continue where you stopped.</p>
+  <p>You can start the story again from the beginning at any time from the main menu. Saved information generally remains available until it is cleared by the game, the app is uninstalled, or the device's app data is removed. Uninstalling the game may permanently delete locally stored progress.</p>
+  <p>Because MAStudio does not store player data on its own servers, there is no personal player data for us to delete from a company database.</p>
+
+  <h2>7. Children's privacy</h2>
+  <p>Wandling is a family-friendly game with no fighting and no scary scenes. It is intended for users who meet the minimum age requirements applicable to Meta Quest and the Meta Horizon Store in their region, and the age rating shown on its store page. The game has no chat, no player accounts and no way to share personal information with other players. We do not knowingly collect personal information from children.</p>
+
+  <h2>8. Data security</h2>
+  <p>Game progress and preferences are stored in the application's local storage on your headset. We do not transmit this locally stored information to our own servers.</p>
+  <p>Users should be aware that uninstalling the game or clearing its application data may remove saved progress.</p>
+
+  <h2>9. Changes to this Privacy Policy</h2>
+  <p>We may update this Privacy Policy when necessary to reflect changes to the game or applicable requirements. Any updates will be published on this page with a revised "Last updated" date.</p>
+
+  <h2>10. Contact us</h2>
+  <p>If you have questions or concerns about this Privacy Policy, please contact:</p>
+  <p>
+    <strong>Developer:</strong> MAStudio<br>
+    <strong>Email:</strong>
+    <a href="mailto:mastudio272@gmail.com">mastudio272@gmail.com</a>
+  </p>
+</main>
+</body>
+</html>
